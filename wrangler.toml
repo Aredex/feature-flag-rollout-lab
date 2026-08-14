@@ -1,0 +1,8 @@
+name = "feature-flag-rollout-lab"
+compatibility_date = "2026-08-14"
+main = "worker-entry.js"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
