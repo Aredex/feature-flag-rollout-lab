@@ -5,7 +5,7 @@ evalúa `evaluate(flag, context)` de forma determinista y simula una población 
 ficticios para ver la distribución real. 100% en el navegador — sin backend, sin cuentas, sin
 datos reales por defecto.
 
-**Demo en producción:** https://feature-flag-rollout-lab.<workers-subdomain>.workers.dev
+**Demo en producción:** https://feature-flag-rollout-lab.alexcuesta-dev.workers.dev
 (el dominio `feature-flag-rollout-lab.alexcuesta.dev` quedará activo cuando el orquestador del
 portafolio adjunte el DNS).
 
